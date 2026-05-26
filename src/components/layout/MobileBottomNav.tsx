@@ -1,13 +1,15 @@
 import { Link } from "@tanstack/react-router";
 import { Home, LayoutGrid, Search, Heart, ShoppingBag } from "lucide-react";
 
-const items = [
+type Item = { to: "/" | "/categories" | "/shop"; label: string; icon: typeof Home; primary?: boolean; badge?: number };
+
+const items: Item[] = [
   { to: "/", label: "Home", icon: Home },
   { to: "/categories", label: "Categories", icon: LayoutGrid },
   { to: "/shop", label: "Search", icon: Search, primary: true },
   { to: "/shop", label: "Wishlist", icon: Heart },
   { to: "/shop", label: "Cart", icon: ShoppingBag, badge: 5 },
-] as const;
+];
 
 export function MobileBottomNav() {
   return (
@@ -28,7 +30,7 @@ export function MobileBottomNav() {
             <Link key={it.label} to={it.to} className="flex flex-col items-center justify-center gap-0.5 text-muted-foreground" activeProps={{ className: "text-primary" }} activeOptions={{ exact: it.to === "/" }}>
               <div className="relative">
                 <Icon className="h-5 w-5" />
-                {"badge" in it && it.badge && (
+                {it.badge && (
                   <span className="absolute -top-1.5 -right-2 h-4 min-w-4 px-1 rounded-full bg-secondary text-secondary-foreground text-[10px] font-bold flex items-center justify-center">{it.badge}</span>
                 )}
               </div>
