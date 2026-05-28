@@ -8,6 +8,8 @@ import {
   Scripts,
 } from "@tanstack/react-router";
 import { Toaster } from "@/components/ui/sonner";
+import { StoreProvider } from "@/lib/store";
+import { CartDrawer } from "@/components/cart/CartDrawer";
 
 import appCss from "../styles.css?url";
 
@@ -94,8 +96,11 @@ function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   return (
     <QueryClientProvider client={queryClient}>
-      <Outlet />
-      <Toaster position="top-right" />
+      <StoreProvider>
+        <Outlet />
+        <CartDrawer />
+        <Toaster position="top-right" />
+      </StoreProvider>
     </QueryClientProvider>
   );
 }
