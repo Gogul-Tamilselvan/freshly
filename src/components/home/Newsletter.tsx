@@ -38,7 +38,7 @@ export function Newsletter() {
                 className="flex-1 bg-transparent text-foreground text-sm py-2.5 focus:outline-none"
               />
             </div>
-            <button className="px-6 py-3 bg-foreground text-background rounded-full font-bold text-sm">
+            <button className="px-6 py-3 gradient-primary text-primary-foreground shadow-soft hover:shadow-glow hover:opacity-95 transition-all rounded-full font-bold text-sm">
               Subscribe
             </button>
           </form>

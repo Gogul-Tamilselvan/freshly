@@ -45,7 +45,7 @@ export function DealsBanner() {
             <div className="flex gap-2 mt-5">
               <button
                 onClick={() => { addItem(featured, 1); toast.success(`${featured.name} added to cart`); }}
-                className="bg-foreground text-background px-6 py-2.5 rounded-full font-bold text-sm inline-flex items-center gap-2 hover:opacity-90 transition-all"
+                className="gradient-primary text-primary-foreground shadow-soft hover:shadow-glow hover:opacity-95 px-6 py-2.5 rounded-full font-bold text-sm inline-flex items-center gap-2 transition-all"
               >
                 Grab Deal <ArrowRight className="h-4 w-4" />
               </button>
@@ -93,7 +93,7 @@ export function DealsBanner() {
             <div className="flex gap-2 mt-5">
               <button
                 onClick={() => { addItem(flash, 1); toast.success(`${flash.name} added to cart`); }}
-                className="bg-foreground text-background px-6 py-2.5 rounded-full font-bold text-sm inline-flex items-center gap-2 hover:opacity-90 transition-all"
+                className="gradient-primary text-primary-foreground shadow-soft hover:shadow-glow hover:opacity-95 px-6 py-2.5 rounded-full font-bold text-sm inline-flex items-center gap-2 transition-all"
               >
                 Shop Flash <ArrowRight className="h-4 w-4" />
               </button>

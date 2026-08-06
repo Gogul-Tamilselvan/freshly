@@ -1,5 +1,6 @@
 import { Leaf, Facebook, Twitter, Instagram, Youtube, MapPin, Mail, Phone } from "lucide-react";
 import { Link } from "@tanstack/react-router";
+import logoUrl from "@/assets/logo.png";
 
 export function Footer() {
   return (
@@ -8,10 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 min-[420px]:grid-cols-2 md:grid-cols-5 gap-8">
           <div className="min-[420px]:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <div className="h-10 w-10 rounded-xl gradient-primary flex items-center justify-center">
-                <Leaf className="h-5 w-5 text-primary-foreground" />
-              </div>
-              <span className="text-2xl font-extrabold">Freshly</span>
+              <img src={logoUrl} alt="Freshly Logo" className="h-10 w-auto rounded-lg" />
             </div>
             <p className="text-sm text-muted-foreground max-w-sm mb-6">
               Premium organic groceries delivered to your door in under 90 minutes. Sourced from
@@ -62,9 +60,7 @@ export function Footer() {
           <FooterCol
             title="Company"
             links={[
-              ["About Us", "/blog"],
               ["Vendors", "/vendors"],
-              ["Blog", "/blog"],
               ["Careers", "/contact"],
               ["Privacy", "/contact"],
             ]}

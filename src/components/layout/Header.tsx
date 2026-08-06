@@ -1,4 +1,5 @@
 import { Link, useNavigate } from "@tanstack/react-router";
+import logoUrl from "@/assets/logo.png";
 import {
   Search,
   Heart,
@@ -24,8 +25,6 @@ const navItems = [
   { to: "/shop", label: "Shop" },
   { to: "/categories", label: "Categories" },
   { to: "/vendors", label: "Vendors" },
-  { to: "/deals", label: "Deals" },
-  { to: "/blog", label: "Blog" },
   { to: "/contact", label: "Contact" },
 ] as const;
 
@@ -291,15 +290,7 @@ export function Header() {
 function Logo() {
   return (
     <div className="flex items-center gap-2">
-      <div className="h-9 w-9 shrink-0 rounded-xl gradient-primary flex items-center justify-center shadow-glow">
-        <Leaf className="h-5 w-5 text-primary-foreground" />
-      </div>
-      <div className="flex flex-col leading-none">
-        <span className="text-lg font-extrabold tracking-tight sm:text-xl">Freshly</span>
-        <span className="hidden text-[10px] text-muted-foreground font-medium min-[360px]:block">
-          organic · market
-        </span>
-      </div>
+      <img src={logoUrl} alt="Freshly Logo" className="h-10 w-auto rounded-lg" />
     </div>
   );
 }
